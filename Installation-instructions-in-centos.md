@@ -1,29 +1,6 @@
 Dependencies
 ------------
 
--   Install development tools
-
-``` bash
-yum -v groupinstall "Development Tools"
-```
-
--   Install python 2.7
-
-``` bash
-yum -v install bzip2-devel db4-devel gdbm-devel libpcap-devel ncurses-devel openssl-devel sqlite-devel readline-devel tk-devel xz-devel zlib-devel
-mkdir -p ~/software/python
-cd ~/software/python
-wget https://www.python.org/ftp/python/2.7.10/Python-2.7.10.tgz
-tar xvfz Python-2.7.10.tgz 
-cd Python-2.7.10
-./configure  --enable-shared 
-make -j 4
-make install
-# Create a file name /etc/ld.so.conf.d/usrlocal.conf
-vi /etc/ld.so.conf.d/usrlocal.conf # Add the following entry /usr/local/lib
-ldconfig -v
-```
-
 -   Basic dependencies using yum
 
 ``` bash
