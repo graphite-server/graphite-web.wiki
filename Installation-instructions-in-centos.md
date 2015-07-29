@@ -54,7 +54,6 @@ Install graphite
 -   Install graphite server after cloning the code from github:
 
 ``` bash
-# Custom made server for BSE
 git clone https://github.com/graphite-server/carbon.git
 git clone https://github.com/graphite-server/ceres.git
 git clone https://github.com/graphite-server/whisper.git
