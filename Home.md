@@ -111,12 +111,12 @@ MEMCACHE_HOSTS = ['127.0.0.1:11211']
 import ldap
 from django_auth_ldap.config import LDAPSearch,LDAPSearchUnion
 USE_AUTH_LDAP = True
-AUTH_LDAP_SERVER_URI = "ldap://dc-00-lsbat.mathworks.com:389"
+AUTH_LDAP_SERVER_URI = "ldap://ldap.company.com:389"
 AUTH_LDAP_BIND_DN = ""
 AUTH_LDAP_BIND_PASSWORD = ""
 AUTH_LDAP_USER_SEARCH = LDAPSearchUnion(
-        LDAPSearch("ou=ah,dc=ad,dc=mathworks,dc=com", ldap.SCOPE_SUBTREE, "(uid=%(user)s)"),
-        LDAPSearch("ou=mail,dc=ad,dc=mathworks,dc=com", ldap.SCOPE_SUBTREE, "(uid=%(user)s)")
+        LDAPSearch("ou=ah,dc=company,dc=com", ldap.SCOPE_SUBTREE, "(uid=%(user)s)"),
+        LDAPSearch("ou=mail,dc=company,dc=com", ldap.SCOPE_SUBTREE, "(uid=%(user)s)")
 )
 ....
 DASHBOARD_REQUIRE_AUTHENTICATION = True
